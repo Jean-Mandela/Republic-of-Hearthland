@@ -1,0 +1,41 @@
+body{
+     font-family:verdana;
+     padding:0 0 0 100px;
+     background-color:#365187;
+     text-align:justify;
+     text-justify:inter-word;
+}
+
+.headerh1{
+     font-size:40px;
+     color:darkred;
+     margin:0 0 70px 0;
+}
+
+nav{
+     background-color:lightblue;
+     text-align:center;
+     padding:10px;
+}
+
+article{
+     background-color:white;
+     padding:20px;
+}
+
+section{
+     margin:0px 0px 50px 0px;
+}
+
+/* basic info about the Republic of Hearthland */
+.infotable{
+     border:thick ridge black;
+     width:40%;
+     margin:25px;
+}
+
+td, tr, th{
+     border:thin inset black;
+     border-radius:1%;
+     padding:5px;
+}
