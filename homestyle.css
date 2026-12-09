@@ -1,3 +1,13 @@
 body{
      font-family:verdana;
+     background-color:rgb(43, 128, 61);
+}
+
+.intro{
+     text-align:center;
+     color:white;
+}
+
+a{
+     color:white;
 }
