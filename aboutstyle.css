@@ -2,6 +2,9 @@ body{
      font-family:verdana;
      padding:0 0 0 100px;
      background-color:#365187;
+     background-image:url("coatofarmsspaced.png");
+     background-repeat:repeat-y;
+     background-size:80px;
      text-align:justify;
      text-justify:inter-word;
 }
